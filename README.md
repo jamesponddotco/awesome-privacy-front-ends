@@ -144,6 +144,7 @@ A curated list of _awesome_ alternative front-ends to popular services such as Y
 - [4Get](https://git.lolcat.ca/lolcat/4get) - A meta search engine that _really_ respects your privacy. `PHP/?`.
 - [Araa](https://github.com/Extravi/araa-search) - A privacy-respecting, ad-free, self-hosted metasearch engine. `Python/AGPL-3.0`.
 - [LibreX](https://github.com/hnhx/librex) - Framework and JavaScript free privacy respecting meta search engine. `PHP/AGPL-3.0`.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 - [SearXNG](https://github.com/searxng/searxng) - a free internet meta search engine which aggregates results from various search engines and databases. `Python/AGPL-3.0`.
 - [Whoogle Search](https://github.com/benbusby/whoogle-search) - A self-hosted, ad-free, privacy-respecting front-end for Google. `Python/MIT`.
 
